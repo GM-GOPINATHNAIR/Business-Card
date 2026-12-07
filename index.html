@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>G. M. Gopinath Nair | Global Commodities Liaisoning Consultant</title>
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com" />
+<style>
+:root {
+--bg-dark: #09090b;
+--card-bg: #121216;
+--card-border: rgba(212, 175, 55, 0.35);
+--gold-primary: #d4af37;
+--gold-light: #f3e5ab;
+--gold-gradient: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+--text-main: #f4f4f6;
+--text-muted: #a1a1aa;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+background-color: var(--bg-dark);
+background-image: radial-gradient(circle at top, #1f1b10 0%, #09090b 65%);
+color: var(--text-main);
+font-family: 'Plus Jakarta Sans', sans-serif;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px 14px;
+}
+.card-container {
+width: 100%;
+max-width: 440px;
+background: var(--card-bg);
+border: 1px solid var(--card-border);
+border-radius: 24px;
+padding: 32px 24px;
+box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.12);
+text-align: center;
+position: relative;
+overflow: hidden;
+}
+.card-container::before {
+content: "";
+position: absolute;
+top: 0; left: 0; right: 0;
+height: 4px;
+background: var(--gold-gradient);
+}
+.logo-wrapper {
+width: 124px;
+height: 124px;
+margin: 0 auto 18px;
+border-radius: 50%;
+padding: 3px;
+background: var(--gold-gradient);
+box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.logo-inner {
+width: 100%;
+height: 100%;
+border-radius: 50%;
+background: #0d0d10;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+padding: 8px;
+}
+.logo-inner img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+border-radius: 50%;
+}
+.monogram {
+font-family: 'Cinzel', serif;
+font-size: 32px;
+font-weight: 700;
+background: var(--gold-gradient);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+letter-spacing: 2px;
+line-height: 1;
+}
+.monogram-sub {
+font-size: 7.5px;
+letter-spacing: 1.5px;
+color: var(--gold-light);
+text-transform: uppercase;
+margin-top: 4px;
+}
+h1 {
+font-family: 'Cinzel', serif;
+font-size: 22px;
+font-weight: 700;
+letter-spacing: 0.8px;
+color: #ffffff;
+margin-bottom: 6px;
+}
+.title {
+font-size: 13.5px;
+font-weight: 600;
+color: var(--gold-primary);
+text-transform: uppercase;
+letter-spacing: 1px;
+margin-bottom: 4px;
+}
+.subtitle {
+font-size: 12.5px;
+color: var(--text-muted);
+margin-bottom: 24px;
+}
+.action-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+margin-bottom: 14px;
+}
+.btn {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+padding: 13px 16px;
+border-radius: 12px;
+font-size: 14px;
+font-weight: 600;
+text-decoration: none;
+cursor: pointer;
+transition: transform 0.18s ease, filter 0.18s ease;
+border: none;
+}
+.btn:active { transform: scale(0.97); }
+.btn-whatsapp {
+background: #1ea851;
+color: #ffffff;
+box-shadow: 0 4px 15px rgba(30, 168, 81, 0.25);
+}
+.btn-call {
+background: #1e1e26;
+color: #ffffff;
+border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.btn-instagram {
+grid-column: span 2;
+background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+color: #ffffff;
+box-shadow: 0 4px 15px rgba(220, 39, 67, 0.25);
+}
+.btn-vcard {
+width: 100%;
+background: var(--gold-gradient);
+color: #09090b;
+font-weight: 700;
+font-size: 14.5px;
+padding: 14px;
+margin-bottom: 26px;
+box-shadow: 0 6px 20px rgba(212, 175, 55, 0.28);
+}
+.divider {
+height: 1px;
+background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.35), transparent);
+margin: 0 0 22px;
+}
+.section-heading {
+font-family: 'Cinzel', serif;
+font-size: 14px;
+letter-spacing: 1.5px;
+color: var(--gold-primary);
+text-transform: uppercase;
+margin-bottom: 14px;
+}
+.sector-box {
+background: rgba(255, 255, 255, 0.03);
+border: 1px solid rgba(212, 175, 55, 0.15);
+border-radius: 14px;
+padding: 14px;
+margin-bottom: 12px;
+text-align: left;
+}
+.sector-title {
+font-size: 12.5px;
+font-weight: 700;
+color: var(--gold-light);
+margin-bottom: 8px;
+display: flex;
+align-items: center;
+gap: 8px;
+}
+.tags {
+display: flex;
+flex-wrap: wrap;
+gap: 6px;
+}
+.tag {
+font-size: 11.5px;
+color: #e4e4e7;
+background: rgba(255, 255, 255, 0.06);
+padding: 4px 9px;
+border-radius: 6px;
+border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.footer {
+margin-top: 20px;
+font-size: 11.5px;
+color: var(--text-muted);
+}
+.footer span {
+color: var(--gold-primary);
+font-weight: 600;
+}
+</style>
+</head>
+<body>
+<main class="card-container">
+<div class="logo-wrapper">
+<div class="logo-inner">
+<div class="monogram">GMG</div>
+<div class="monogram-sub">G.M. Gopinath Nair</div>
+</div>
+</div>
+
+<h1>G. M. GOPINATH NAIR</h1>
+<div class="title">Global Commodities Liaisoning Consultant</div>
+<div class="subtitle">International Gold Trader & Business Consultant • Worldwide</div>
+
+<div class="action-grid">
+<a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+<i class="fa-brands fa-whatsapp"></i> WhatsApp
+</a>
+<a href="tel:+917305157922" class="btn btn-call">
+<i class="fa-solid fa-phone"></i> Call Now
+</a>
+<a href="https://www.instagram.com/gm.gopinathnair" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+<i class="fa-brands fa-instagram"></i> Follow @gm.gopinathnair
+</a>
+</div>
+
+<button onclick="downloadVCard()" class="btn btn-vcard">
+<i class="fa-solid fa-address-card"></i> Save Contact (vCard)
+</button>
+
+<div class="divider"></div>
+<div class="section-heading">Commodities & Sectors</div>
+
+<div class="sector-box">
+<div class="sector-title"><i class="fa-solid fa-coins"></i> Precious Metals & Energy</div>
+<div class="tags">
+<span class="tag">Gold Bars</span>
+<span class="tag">Crude</span>
+<span class="tag">Diesel EN590</span>
+<span class="tag">Coal & Coke</span>
+<span class="tag">Lignite</span>
+<span class="tag">Bituminous</span>
+</div>
+</div>
+
+<div class="sector-box">
+<div class="sector-title"><i class="fa-solid fa-industry"></i> Metals, Mineral Ores & Scrap</div>
+<div class="tags">
+<span class="tag">Iron Ore</span>
+<span class="tag">Manganese</span>
+<span class="tag">Copper & Cathode</span>
+<span class="tag">Chrome</span>
+<span class="tag">Tantalite</span>
+<span class="tag">Niobium</span>
+<span class="tag">Aluminium Ingot</span>
+<span class="tag">Bauxite</span>
+<span class="tag">Cement</span>
+<span class="tag">Rails & Iron Scrap</span>
+<span class="tag">Tyre & Metal Scrap</span>
+</div>
+</div>
+
+<div class="sector-box">
+<div class="sector-title"><i class="fa-solid fa-seedling"></i> Agro & Marine Commodities</div>
+<div class="tags">
+<span class="tag">Dried Raw Cashew Nuts</span>
+<span class="tag">Peanuts</span>
+<span class="tag">Arabica Coffee</span>
+<span class="tag">Gum Arabic</span>
+<span class="tag">Sugar ICUMSA</span>
+<span class="tag">Green Moong</span>
+<span class="tag">Sesame Seeds</span>
+<span class="tag">Green Peas</span>
+<span class="tag">Fresh & Frozen Seafood</span>
+</div>
+</div>
+
+<div class="footer">
+Direct Contact: <span>+91 7305157922</span> • Worldwide Operations
+</div>
+</main>
+
+<script>
+function downloadVCard() {
+const vcard = [
+"BEGIN:VCARD",
+"VERSION:3.0",
+"N:Nair;G. M. Gopinath;;;",
+"FN:G. M. Gopinath Nair",
+"ORG:GMG - Global Commodities Liaisoning",
+"TITLE:Global Commodities Liaisoning Consultant",
+"TEL;TYPE=CELL,VOICE:+917305157922",
+"URL;TYPE=Instagram:https://www.instagram.com/gm.gopinathnair",
+"NOTE:Liaisoning Consultant for Gold Bars, Energy, Metals & Ores, Scrap, and Agro/Marine Commodities.",
+"END:VCARD"
+ ].join("\n");
+
+const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8;" });
+const url = URL.createObjectURL(blob);
+const link = document.createElement("a");
+link.href = url;
+link.setAttribute("download", "GM_Gopinath_Nair.vcf");
+document.body.appendChild(link);
+
+link.click();
+document.body.removeChild(link);
+URL.revokeObjectURL(url);
+}
