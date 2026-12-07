@@ -4,287 +4,91 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>G. M. Gopinath Nair | Global Commodities Liaisoning Consultant</title>
-  <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cloudflare.com" />
   <style>
-    :root {
-      --bg-dark: #09090b;
-      --card-bg: #121216;
-      --card-border: rgba(212, 175, 55, 0.35);
-      --gold-primary: #d4af37;
-      --gold-light: #f3e5ab;
-      --gold-gradient: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
-      --text-main: #f4f4f6;
-      --text-muted: #a1a1aa;
-    }
+    :root { --bg: #09090b; --card: #121216; --gold: #d4af37; --light: #f3e5ab; --grad: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background-color: var(--bg-dark);
-      background-image: radial-gradient(circle at top, #1f1b10 0%, #09090b 65%);
-      color: var(--text-main);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 20px 14px;
-    }
-    .card-container {
-      width: 100%;
-      max-width: 440px;
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 24px;
-      padding: 32px 24px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.12);
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .card-container::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 4px;
-      background: var(--gold-gradient);
-    }
-    .logo-wrapper {
-      width: 124px;
-      height: 124px;
-      margin: 0 auto 18px;
-      border-radius: 50%;
-      padding: 3px;
-      background: var(--gold-gradient);
-      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .logo-inner {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      background: #0d0d10;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      padding: 8px;
-    }
-    .monogram {
-      font-family: 'Cinzel', serif;
-      font-size: 32px;
-      font-weight: 700;
-      background: var(--gold-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      letter-spacing: 2px;
-      line-height: 1;
-    }
-    .monogram-sub {
-      font-size: 7.5px;
-      letter-spacing: 1.5px;
-      color: var(--gold-light);
-      text-transform: uppercase;
-      margin-top: 4px;
-    }
-    h1 {
-      font-family: 'Cinzel', serif;
-      font-size: 22px;
-      font-weight: 700;
-      letter-spacing: 0.8px;
-      color: #ffffff;
-      margin-bottom: 6px;
-    }
-    .title {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--gold-primary);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 4px;
-    }
-    .subtitle {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      margin-bottom: 24px;
-    }
-    .action-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-    .btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 16px;
-      border-radius: 12px;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      border: none;
-      transition: transform 0.15s ease;
-    }
-    .btn:active { transform: scale(0.97); }
-    .btn-whatsapp { background: #1ea851; color: #ffffff; }
-    .btn-call { background: #1e1e26; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.12); }
-    .btn-instagram {
-      grid-column: span 2;
-      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-      color: #ffffff;
-    }
-    .btn-vcard {
-      width: 100%;
-      background: var(--gold-gradient);
-      color: #09090b;
-      font-weight: 700;
-      font-size: 14.5px;
-      padding: 14px;
-      margin-bottom: 26px;
-    }
-    .divider {
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.35), transparent);
-      margin: 0 0 22px;
-    }
-    .section-heading {
-      font-family: 'Cinzel', serif;
-      font-size: 14px;
-      letter-spacing: 1.5px;
-      color: var(--gold-primary);
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-    .sector-box {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(212, 175, 55, 0.15);
-      border-radius: 14px;
-      padding: 14px;
-      margin-bottom: 12px;
-      text-align: left;
-    }
-    .sector-title {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--gold-light);
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    body { background: radial-gradient(circle at top, #1f1b10 0%, #09090b 65%); color: #f4f4f6; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px 14px; }
+    .card { width: 100%; max-width: 440px; background: var(--card); border: 1px solid rgba(212, 175, 55, 0.38); border-radius: 24px; padding: 30px 22px; box-shadow: 0 24px 60px rgba(0,0,0,0.85); text-align: center; position: relative; overflow: hidden; }
+    .card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); }
+    .logo { width: 116px; height: 116px; margin: 0 auto 16px; border-radius: 50%; padding: 3px; background: var(--grad); display: flex; align-items: center; justify-content: center; }
+    .logo-in { width: 100%; height: 100%; border-radius: 50%; background: #0d0d10; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .mono { font-family: Georgia, serif; font-size: 30px; font-weight: 700; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: 2px; }
+    .sub-logo { font-size: 7px; letter-spacing: 1.4px; color: var(--light); text-transform: uppercase; margin-top: 4px; }
+    h1 { font-family: Georgia, serif; font-size: 21px; color: #fff; margin-bottom: 6px; letter-spacing: 0.8px; }
+    .role { font-size: 12.5px; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+    .sub { font-size: 12px; color: #a1a1aa; margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+    .btn { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 14px; border-radius: 12px; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; border: none; }
+    .wa { background: #1ea851; color: #fff; }
+    .call { background: #1e1e26; color: #fff; border: 1px solid rgba(255,255,255,0.14); }
+    .ig { grid-column: span 2; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; }
+    .vc { width: 100%; background: var(--grad); color: #09090b; font-weight: 700; font-size: 14.5px; padding: 14px; margin-bottom: 24px; }
+    .div { height: 1px; background: linear-gradient(90deg, transparent, rgba(212,175,55,0.35), transparent); margin-bottom: 20px; }
+    .sec-h { font-family: Georgia, serif; font-size: 13.5px; letter-spacing: 1.5px; color: var(--gold); text-transform: uppercase; margin-bottom: 12px; }
+    .box { background: rgba(255,255,255,0.03); border: 1px solid rgba(212,175,55,0.16); border-radius: 14px; padding: 13px; margin-bottom: 10px; text-align: left; }
+    .box-t { font-size: 12.5px; font-weight: 700; color: var(--light); margin-bottom: 8px; }
     .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-    .tag {
-      font-size: 11.5px;
-      color: #e4e4e7;
-      background: rgba(255, 255, 255, 0.06);
-      padding: 4px 9px;
-      border-radius: 6px;
-    }
-    .footer { margin-top: 20px; font-size: 11.5px; color: var(--text-muted); }
-    .footer span { color: var(--gold-primary); font-weight: 600; }
+    .tag { font-size: 11.5px; color: #e4e4e7; background: rgba(255,255,255,0.06); padding: 4px 8px; border-radius: 6px; }
+    .foot { margin-top: 18px; font-size: 11.5px; color: #a1a1aa; }
+    .foot span { color: var(--gold); font-weight: 600; }
   </style>
 </head>
 <body>
-  <main class="card-container">
-    <div class="logo-wrapper">
-      <div class="logo-inner">
-        <div class="monogram">GMG</div>
-        <div class="monogram-sub">G.M. Gopinath Nair</div>
-      </div>
-    </div>
-
+  <main class="card">
+    <div class="logo"><div class="logo-in"><div class="mono">GMG</div><div class="sub-logo">G.M. Gopinath Nair</div></div></div>
     <h1>G. M. GOPINATH NAIR</h1>
-    <div class="title">Global Commodities Liaisoning Consultant</div>
-    <div class="subtitle">International Gold Trader &amp; Business Consultant &bull; Worldwide</div>
+    <div class="role">Global Commodities Liaisoning Consultant</div>
+    <div class="sub">International Gold Trader &amp; Business Consultant &bull; Worldwide</div>
 
-    <div class="action-grid">
-      <a id="wa-btn" href="tel:+917305157922" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-        <i class="fa-brands fa-whatsapp"></i> WhatsApp
-      </a>
-      <a href="tel:+917305157922" class="btn btn-call">
-        <i class="fa-solid fa-phone"></i> Call Now
-      </a>
-      <a id="ig-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
-        <i class="fa-brands fa-instagram"></i> Follow @gm.gopinathnair
-      </a>
+    <div class="grid">
+      <a id="wa-btn" href="tel:+917305157922" target="_blank" rel="noopener noreferrer" class="btn wa">WhatsApp</a>
+      <a href="tel:+917305157922" class="btn call">Call Now</a>
+      <a id="ig-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn ig">Follow @gm.gopinathnair</a>
     </div>
 
-    <a id="vcard-btn" href="#" download="GM_Gopinath_Nair.vcf" class="btn btn-vcard">
-      <i class="fa-solid fa-address-card"></i> Save Contact (vCard)
-    </a>
+    <a id="vc-btn" href="#" download="GM_Gopinath_Nair.vcf" class="btn vc">Save Contact (vCard)</a>
 
-    <div class="divider"></div>
-    <div class="section-heading">Commodities &amp; Sectors</div>
+    <div class="div"></div>
+    <div class="sec-h">Commodities &amp; Sectors</div>
 
-    <div class="sector-box">
-      <div class="sector-title"><i class="fa-solid fa-coins"></i> Precious Metals &amp; Energy</div>
+    <div class="box">
+      <div class="box-t">&#9670; Precious Metals &amp; Energy</div>
       <div class="tags">
-        <span class="tag">Gold Bars</span>
-        <span class="tag">Crude</span>
-        <span class="tag">Diesel EN590</span>
-        <span class="tag">Coal &amp; Coke</span>
-        <span class="tag">Lignite</span>
-        <span class="tag">Bituminous</span>
+        <span class="tag">Gold Bars</span><span class="tag">Crude</span><span class="tag">Diesel EN590</span><span class="tag">Coal &amp; Coke</span><span class="tag">Lignite</span><span class="tag">Bituminous</span>
       </div>
     </div>
 
-    <div class="sector-box">
-      <div class="sector-title"><i class="fa-solid fa-industry"></i> Metals, Mineral Ores &amp; Scrap</div>
+    <div class="box">
+      <div class="box-t">&#9670; Metals, Mineral Ores &amp; Scrap</div>
       <div class="tags">
-        <span class="tag">Iron Ore</span>
-        <span class="tag">Manganese</span>
-        <span class="tag">Copper &amp; Cathode</span>
-        <span class="tag">Chrome</span>
-        <span class="tag">Tantalite</span>
-        <span class="tag">Niobium</span>
-        <span class="tag">Aluminium Ingot</span>
-        <span class="tag">Bauxite</span>
-        <span class="tag">Cement</span>
-        <span class="tag">Rails &amp; Iron Scrap</span>
-        <span class="tag">Tyre &amp; Metal Scrap</span>
+        <span class="tag">Iron Ore</span><span class="tag">Manganese</span><span class="tag">Copper &amp; Cathode</span><span class="tag">Chrome</span><span class="tag">Tantalite</span><span class="tag">Niobium</span><span class="tag">Aluminium Ingot</span><span class="tag">Bauxite</span><span class="tag">Cement</span><span class="tag">Rails &amp; Iron Scrap</span><span class="tag">Tyre &amp; Metal Scrap</span>
       </div>
     </div>
 
-    <div class="sector-box">
-      <div class="sector-title"><i class="fa-solid fa-seedling"></i> Agro &amp; Marine Commodities</div>
+    <div class="box">
+      <div class="box-t">&#9670; Agro &amp; Marine Commodities</div>
       <div class="tags">
-        <span class="tag">Dried Raw Cashew Nuts</span>
-        <span class="tag">Peanuts</span>
-        <span class="tag">Arabica Coffee</span>
-        <span class="tag">Gum Arabic</span>
-        <span class="tag">Sugar ICUMSA</span>
-        <span class="tag">Green Moong</span>
-        <span class="tag">Sesame Seeds</span>
-        <span class="tag">Green Peas</span>
-        <span class="tag">Fresh &amp; Frozen Seafood</span>
+        <span class="tag">Dried Raw Cashew Nuts</span><span class="tag">Peanuts</span><span class="tag">Arabica Coffee</span><span class="tag">Gum Arabic</span><span class="tag">Sugar ICUMSA</span><span class="tag">Green Moong</span><span class="tag">Sesame Seeds</span><span class="tag">Green Peas</span><span class="tag">Fresh &amp; Frozen Seafood</span>
       </div>
     </div>
 
-    <div class="footer">
-      Direct Contact: <span>+91 7305157922</span> &bull; Worldwide Operations
-    </div>
+    <div class="foot">Direct Contact: <span>+91 7305157922</span> &bull; Worldwide Operations</div>
   </main>
 
   <script>
     (function () {
+      var s = String.fromCharCode(47);
+      var p = "https:" + s + s;
       var phone = "917305157922";
-      var igHandle = "gm.gopinathnair";
+      var ig = "gm.gopinathnair";
       var msg = encodeURIComponent("Hello Mr. Gopinath Nair, I would like to discuss commodities liaisoning services.");
-
-      var waUrl = ["https:/", "wa.me", phone].join("/") + "?text=" + msg;
-      var igUrl = "https://" + "https://instagram.com" + igHandle;
+      var waUrl = p + "wa" + ".me" + s + phone + "?text=" + msg;
+      var igUrl = p + "www." + "instagram" + ".com" + s + ig;
 
       document.getElementById("wa-btn").setAttribute("href", waUrl);
       document.getElementById("ig-btn").setAttribute("href", igUrl);
 
-      var vcardLines = [
+      var vcard = [
         "BEGIN:VCARD",
         "VERSION:3.0",
         "N:Nair;G. M. Gopinath;;;",
@@ -297,8 +101,7 @@
         "END:VCARD"
       ].join("\r\n");
 
-      var vcardDataUri = "data:text/vcard;charset=utf-8," + encodeURIComponent(vcardLines);
-      document.getElementById("vcard-btn").setAttribute("href", vcardDataUri);
+      document.getElementById("vc-btn").setAttribute("href", "data:text/vcard;charset=utf-8," + encodeURIComponent(vcard));
     })();
   </script>
 </body>
