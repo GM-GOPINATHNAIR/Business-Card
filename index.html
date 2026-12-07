@@ -279,7 +279,7 @@
       var msg = encodeURIComponent("Hello Mr. Gopinath Nair, I would like to discuss commodities liaisoning services.");
 
       var waUrl = ["https:/", "wa.me", phone].join("/") + "?text=" + msg;
-      var igUrl = ["https:/", "https://instagram.com", igHandle].join("/");
+      var igUrl = "https://" + "https://instagram.com" + igHandle;
 
       document.getElementById("wa-btn").setAttribute("href", waUrl);
       document.getElementById("ig-btn").setAttribute("href", igUrl);
